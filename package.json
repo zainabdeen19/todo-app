@@ -1,0 +1,30 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "A full-stack todo application with Node.js/Express backend and React/Redux frontend",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd backend && npm run dev",
+    "dev:client": "cd frontend && npm run dev",
+    "build": "concurrently \"npm run build:server\" \"npm run build:client\"",
+    "build:server": "cd backend && npm run build",
+    "build:client": "cd frontend && npm run build",
+    "start": "concurrently \"npm run start:server\" \"npm run start:client\"",
+    "start:server": "cd backend && npm start",
+    "start:client": "cd frontend && npm run preview"
+  },
+  "keywords": [
+    "todo",
+    "fullstack",
+    "nodejs",
+    "express",
+    "react",
+    "redux"
+  ],
+  "author": "Tech Assessment",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}

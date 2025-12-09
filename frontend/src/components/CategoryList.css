@@ -1,0 +1,9 @@
+.category-list-container h2 {
+  margin-top: 0;
+}
+
+.category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}

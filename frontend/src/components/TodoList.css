@@ -1,0 +1,15 @@
+.todo-list-container h2 {
+  margin-top: 0;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list-empty {
+  text-align: center;
+  padding: 30px;
+  color: #6c757d;
+}

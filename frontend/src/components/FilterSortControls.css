@@ -1,0 +1,30 @@
+.filter-sort-controls {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 15px;
+}
+
+.filter-control,
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: black
+}
+
+.filter-control label,
+.sort-control label {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.filter-control select,
+.sort-control select {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

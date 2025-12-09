@@ -1,0 +1,36 @@
+export interface Todo {
+  id: string;
+  title: string;
+  description: string;
+  dueDate: string;
+  categoryId: string;
+  completed: boolean;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface Category {
+  id: string;
+  name: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface CreateTodoRequest {
+  title: string;
+  description: string;
+  dueDate: string;
+  categoryId: string;
+}
+
+export interface UpdateTodoRequest {
+  title?: string;
+  description?: string;
+  dueDate?: string;
+  categoryId?: string;
+  completed?: boolean;
+}
+
+export interface CreateCategoryRequest {
+  name: string;
+}

@@ -1,0 +1,13 @@
+.category-form {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 20px;
+  color: black
+}
+
+.category-form h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
